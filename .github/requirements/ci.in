@@ -6,4 +6,4 @@
 oletools==0.60.2
 pyOpenVBA==6.6.0
 pyVBAanalysis==3.0.3
-yara-x==1.24.0
+yara-x==1.25.0
